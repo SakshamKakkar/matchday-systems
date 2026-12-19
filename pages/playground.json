@@ -1,0 +1,69 @@
+[
+  {
+    "name": "MatchFlow",
+    "symbol": "pulse",
+    "copy": "Replay a match, map every shot and compare expected goals.",
+    "stack": "Server-sent events \u00b7 SVG",
+    "render": "matchLab",
+    "tint": "var(--accent)"
+  },
+  {
+    "name": "SeatLock",
+    "symbol": "ticket",
+    "copy": "Race six fans for one seat and watch the waitlist move.",
+    "stack": "SQL \u00b7 Optimistic locking",
+    "render": "seatLab",
+    "tint": "var(--orange)"
+  },
+  {
+    "name": "LedgerLoop",
+    "symbol": "ledger",
+    "copy": "Retry and reverse payments in a double-entry ledger.",
+    "stack": "SQL \u00b7 Idempotency",
+    "render": "ledgerLab",
+    "tint": "var(--purple)"
+  },
+  {
+    "name": "PocketKV",
+    "symbol": "chip",
+    "copy": "Try an LRU cache and inspect the C++ TCP server behind the project.",
+    "stack": "C++17 \u00b7 RESP2 \u00b7 TCP",
+    "render": "cacheLab",
+    "tint": "#58ace4"
+  },
+  {
+    "name": "ScoutIQ",
+    "symbol": "radar",
+    "copy": "Find similar players and compare tactical fit within a budget.",
+    "stack": "Nearest neighbours \u00b7 SVG",
+    "render": "scoutLab",
+    "tint": "#e96494"
+  },
+  {
+    "name": "StadiumOS",
+    "slug": "stadiumos",
+    "copy": "Run a ticket sale and recover an interrupted checkout.",
+    "stack": "SQL \u00b7 Queueing \u00b7 Recovery",
+    "render": "stadiumLab",
+    "tint": "#ce1d52",
+    "symbol": "play"
+  },
+  {
+    "name": "PitchVision",
+    "slug": "pitchvision",
+    "copy": "Track two teams and turn end-zone entries into highlights.",
+    "stack": "Computer vision \u00b7 Canvas",
+    "render": "pitchVision",
+    "tint": "#1b62be",
+    "symbol": "play"
+  },
+  {
+    "name": "ScoutIQ Pro",
+    "slug": "scoutiq-pro",
+    "copy": "Project player ratings and compare estimated transfer fees.",
+    "stack": "Regression \u00b7 Player vectors",
+    "render": "scoutPro",
+    "tint": "#713fb1",
+    "symbol": "play"
+  }
+]

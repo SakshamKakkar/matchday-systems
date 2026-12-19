@@ -1,0 +1,85 @@
+.topTabs{margin:22px auto 16px}
+.arcTabs{gap:9px}
+.arcTabs a{padding-inline:13px}
+#freeKicks{padding:20px 24px 24px;border:1px solid var(--edge);box-shadow:0 4px #33134318;background:var(--layer);border-radius:23px;margin-bottom:46px}
+body[data-section=arcade] main #freeKicks h1{font-size:clamp(1.75rem,2.35vw,2.3rem);line-height:1;letter-spacing:-.05em;margin:0}
+.fkTitle,.fkHead,.fkExtras,.fkStats,.fkMoves{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.fkTitle{margin-bottom:18px}
+#totalStars{font:700 .93rem var(--display);color:var(--accent)}
+#freeKicks #gameBoard{display:grid;grid-template-columns:minmax(0,1fr) 29%;gap:26px;padding:0;border:none;box-shadow:none;background:none}
+.fkViewport{background:#382653;position:relative;border-radius:14px;overflow:hidden}
+.fkViewport canvas{display:block;width:100%;height:auto;touch-action:none;cursor:crosshair}
+.fkViewport:focus-within{outline:2px solid var(--accent);outline-offset:2px}
+#fkTag:not([hidden]){position:absolute;left:50%;top:10%;transform:translateX(-50%);padding:7px 20px;border-radius:12px;background:#291938ed;color:#fff4bf;border:2px solid #ffde79;font:700 clamp(1rem,2.1vw,1.6rem) var(--display);text-align:center;white-space:nowrap}
+.fkStats{padding:14px 0 16px;gap:8px}
+.fkStats div{display:grid;gap:3px}
+.fkStats small,.fkPanel output,.fkExtras b{font:.875rem var(--mono);color:var(--mid)}
+.fkStats strong{font:700 1.14rem var(--display)}
+.fkStats div:last-child{text-align:right}
+.fkMoves .btn{flex:1;user-select:none;touch-action:none}
+.fkMoves .engaged,.fkModes button[aria-pressed=true]{background:var(--text);color:var(--layer)}
+#gameBoard #fkKick{font-size:1.1rem;min-height:48px}
+#gameBoard #fkNote{margin:11px 0 0;line-height:1.5;padding:0;border:0;font:700 .94rem/1.45 var(--display);color:var(--mid)}
+.fkHead{font:700 1.12rem var(--display)}
+#fkRestart{font-size:.92rem;color:var(--accent)}
+.fkModes{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:14px 0}
+.fkModes button{border:1px solid var(--edge);border-radius:11px;padding:10px 0;font:700 .96rem var(--display)}
+.fkModes button:hover,#fkRestart:hover{text-decoration:underline}
+.fkPanel p{font-size:1rem;line-height:1.44;margin:12px 0;color:var(--mid)}
+.fkPanel label{display:grid;grid-template-columns:1fr auto;align-items:baseline;gap:5px;margin:12px 0 0;font:700 1rem var(--display)}
+.fkPanel input{grid-column:1/-1;accent-color:var(--accent);width:100%;padding:0;cursor:pointer}
+.fkPanel .nextStar{color:var(--accent);font:700 .95rem var(--display);margin-top:16px}
+.fkExtras{border-top:1px solid var(--line);padding-top:14px}
+.fkExtras b{font-size:.86rem}
+#freeKicks+.arcade{padding-top:35px}
+#freeKicks+.arcade h2{font-size:2rem}
+@media(max-width:1350px){.arcTabs a{flex-direction:column;gap:3px;padding:8px}}
+@media(max-width:1090px){
+ #freeKicks #gameBoard{grid-template-columns:minmax(0,1fr) 33%;gap:18px}
+ .arcTabs a{padding:7px 4px;font-size:.92rem}
+}
+@media(max-width:970px){
+ .topTabs{max-width:unset;gap:10px}
+ .topTabs .arcTabs{flex:1}
+ #freeKicks{padding:16px}
+ #freeKicks #gameBoard{grid-template-columns:1fr}
+ .fkPanel{border-top:1px solid var(--line);padding-top:13px}
+ .fkModes{grid-template-columns:repeat(4,1fr)}
+ .fkExtras{justify-content:flex-start;gap:22px}
+ .fkPanel label{display:inline-grid;width:31%;margin-right:2%;vertical-align:top}
+ .fkPanel label:last-of-type{margin-right:0}
+}
+@media(max-width:740px){
+ .arenaTools .arcTabs{flex:1 0 100%;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}
+ .arcTabs a{justify-content:space-between;align-self:stretch;padding:8px 1px;font-size:.8rem;text-align:center}
+ .arcTabs [data-stars]{font-size:.83rem}
+ .topTabs{margin:12px auto 10px}
+ .topTabs #audioSwitch{min-height:34px}
+ #freeKicks{width:94%;padding:12px;border-radius:17px}
+ .fkPanel label{display:grid;width:100%}
+ .fkModes{grid-template-columns:1fr 1fr}
+ .fkStats strong{font-size:.91rem}
+ .fkStats small{font-size:.76rem}
+ .fkStats{gap:4px}
+ .fkTitle{margin-bottom:13px}
+ .fkMoves{gap:6px}
+ #freeKicks #gameBoard .fkMoves .btn{padding-inline:4px;font-size:.96rem}
+ #totalStars{font-size:.81rem}
+ .fkPanel .nextStar{padding-right:48px}
+}
+@media(max-width:390px){
+ .arcTabs a{font-size:.74rem;letter-spacing:-.02em;overflow-wrap:anywhere}
+ .arcTabs [data-stars]{font-size:.73rem}
+ .fkStats strong{font-size:.83rem}
+}
+.arcTabs a{flex-direction:column;justify-content:center;align-self:stretch;gap:4px;text-align:center}
+.fkModes button{display:grid;gap:2px;padding:7px 0}
+.fkModes small{font:.8125rem var(--mono)}
+.fkPanel p{margin:10px 0}
+@media(max-width:740px){
+ .arcTabs a{justify-content:space-between}
+ .arcTabs .longTitle{display:none}
+}
+@media(max-width:355px){
+ .arcTabs a{font-size:.73rem;letter-spacing:-.045em}
+}

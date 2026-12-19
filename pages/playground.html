@@ -1,0 +1,8 @@
+<section class="wrap" id="playground"><div class="sectiontop"><h1>Playground<span>.</span></h1><div class="views" role="group" aria-label="Project layout"><button aria-label="Grid view" aria-pressed="true" data-icon="grid"></button><button aria-label="List view" aria-pressed="false" data-icon="list"></button></div></div>
+<p class="sub">Try the engineering demos and inspect their architecture. For games, visit the <a href="/arcade/"><u>Matchday Arcade</u></a>.</p>
+<div id="cards">@@DEMOS@@</div>
+<div id="bench" aria-label="Local tests">
+<a href="/playground/seatlock/" style="--tint:var(--orange)"><small>SeatLock · local HTTP</small><b>1 winning hold</b><p>100 simultaneous requests from six simulated fans for one seat.</p></a>
+<a href="/playground/ledgerloop/" style="--tint:var(--purple)"><small>LedgerLoop · local HTTP</small><b>1 payment</b><p>24 submissions with the same ID left exactly one pair of entries.</p></a>
+<a href="/playground/pocketkv/" style="--tint:#58ace4"><small>PocketKV · local TCP</small><b id="speed">5,000 reads</b><p>One connection, 5,000 sequential reads of a one-byte value after warmup.</p></a>
+</div></section>

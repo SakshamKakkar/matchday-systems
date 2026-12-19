@@ -1,0 +1,1 @@
+{"name":"matchday-systems","type":"module","private":true,"scripts":{"dev":"node local.mjs","build":"bash scripts/build.sh","test":"node --test tests/api.mjs tests/scout.mjs tests/pages.mjs tests/season.mjs","validate":"node scripts/validate-artifact.mjs"}}

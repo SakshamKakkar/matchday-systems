@@ -1,0 +1,57 @@
+[
+  {
+    "slug": "top-bins",
+    "name": "Top Bins",
+    "skill": "Free kicks",
+    "copy": "Bend a free kick past the wall and into the top corner.",
+    "rules": "Aim at the net, shoot and steer the ball in flight.",
+    "key": "bins-best",
+    "unit": " pts",
+    "color": "#8b1047",
+    "paper": "#ffded0"
+  },
+  {
+    "slug": "club-cup",
+    "name": "Club Cup",
+    "skill": "Table football",
+    "copy": "Take Barça, Real Madrid, Arsenal or PSG to the title.",
+    "rules": "Drag your striker or use the arrow keys. Score three in the right goal to win. Beat two clubs to lift the cup.",
+    "key": "cup-best",
+    "unit": " / 3",
+    "color": "#6325a5",
+    "paper": "#ece1ff"
+  },
+  {
+    "slug": "penalty",
+    "name": "Penalty Shootout",
+    "skill": "Timing",
+    "copy": "Pick your corner and beat the keeper from the spot.",
+    "rules": "Choose left, centre or right. Shoot when the marker enters the green zone. You get five attempts.",
+    "key": "pen-best",
+    "unit": " / 5",
+    "color": "#a7144e",
+    "paper": "#ffe1df"
+  },
+  {
+    "slug": "pass-recall",
+    "name": "Pass Recall",
+    "skill": "Memory",
+    "copy": "Watch the move and repeat each pass in order.",
+    "rules": "Start a round and watch the numbered players light up. Tap them in the same order. Each round adds one pass. A wrong pass ends the run.",
+    "key": "pass-best",
+    "unit": " rounds",
+    "color": "#1155b9",
+    "paper": "#dceaff"
+  },
+  {
+    "slug": "kit-pairs",
+    "name": "Kit Pairs",
+    "skill": "Matching",
+    "copy": "Find six pairs of shirts in as few turns as possible.",
+    "rules": "Turn over two cards at a time. Matching shirts stay face up. Clear the deck in as few turns as you can.",
+    "key": "kits-best",
+    "unit": " turns",
+    "color": "#006649",
+    "paper": "#d2f4e5"
+  }
+]
